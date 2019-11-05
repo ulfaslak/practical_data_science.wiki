@@ -1,1 +1,1 @@
-Welcome to the practical_data_science wiki!
+Welcome to the practical_data_science wiki! Here you can find general information about the course, such as what each week's session is about, how assignments and projects work, how grades are given and how assignment evaluation works.
